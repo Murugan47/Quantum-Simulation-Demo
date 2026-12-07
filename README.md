@@ -32,33 +32,6 @@ As the traditional character crosses, the bridge shows **stress**: the triangles
 
 The simulation starts paused at speed 0, so press **Increase** or drag the slider to start it.
 
-## Run it locally
-
-1. Install [Godot 4.7](https://godotengine.org/download) (the project uses the GL Compatibility renderer).
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/murugan47/Quantum-Simulation-Demo.git
-   ```
-3. Open Godot, click **Import**, and select the `project.godot` file.
-4. Press **F5** to run.
-
-## Project structure
-
-```
-.
-├── assets/     # Flags, character sprite, fonts, icon
-├── scenes/
-│   └── main_scene.tscn   # The whole simulation
-├── src/
-│   ├── movement_script_1.gd    # Quantum character movement
-│   ├── movement_script_2.gd    # Traditional character movement
-│   ├── trad_tung_stress.gd     # Bridge stress effect
-│   ├── game_speed.gd           # Simulation speed control
-│   ├── difference_label.gd     # Percentage difference readout
-│   └── slider_label.gd         # Speed label
-└── project.godot
-```
-
 ## Credits
 
 - Built with [Godot Engine](https://godotengine.org/).
